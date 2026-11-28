@@ -1,5 +1,4 @@
-# aibnb_ml_crispdm
-
+# New York Airbnb price prediction
 
 # Business Understanding
 This project analyzes **Airbnb listings in New York City**, one of the largest tourism markets in the world.  
@@ -104,4 +103,10 @@ Supports future integration with **Streamlit dashboards** or APIs.
 - **Classification:** F1-score >70% (RF = 0.74 for success)  
 - **Segmentation:** 100% listings grouped into 4 distinct profiles (target exceeded)  
 - **Business Impact:** clearer pricing strategy, improved revenue/occupancy potential  
-- **Usability:** interpretable metrics and visualizations for hosts & managers  
+- **Usability:** interpretable metrics and visualizations for hosts & managers
+
+# Autors
+
+- João Duarte
+- [Mª Eduarda Ferreira](https://github.com/Eduarda-Ferreiraa)
+- [Rafael Ferreira](https://github.com/RafaMFerreira)
