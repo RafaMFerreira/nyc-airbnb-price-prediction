@@ -1,4 +1,5 @@
 # New York Airbnb price prediction
+Paradigmas de Aprendizagem Automática, Ciência de Dados - Universidade do Minho, 2024/2025
 
 # Business Understanding
 This project analyzes **Airbnb listings in New York City**, one of the largest tourism markets in the world.  
